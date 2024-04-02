@@ -1,7 +1,7 @@
 NG-Scope-5G
 ===========
 
-## [Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
+## [1. Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
 
 
 ## Files and functions
