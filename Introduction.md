@@ -1,0 +1,1 @@
+NG-Scope-5G receives signals from the standalone 5G base station and decodes the DCIs.
