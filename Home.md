@@ -1,6 +1,6 @@
-* [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Introduction)
+* [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction)
 
-* [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Build-Instructions)
+* [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions)
 
 
 ## Files and functions
