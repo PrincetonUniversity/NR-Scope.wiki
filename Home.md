@@ -7,3 +7,4 @@
   * [Usage](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#usage)
 * [Update Logs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/3.-Update-Logs)
 * [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-TODOs)
+* [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-functions)
