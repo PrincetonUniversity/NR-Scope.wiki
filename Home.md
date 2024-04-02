@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
+* [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Introduction)
 
 * [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
 
