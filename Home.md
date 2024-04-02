@@ -5,6 +5,7 @@
   * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
   * [Files and Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#files-and-functions)
   * [Usage](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#usage)
+* [Update Logs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/3.-Update-Logs)
 
 ## Logs
 
