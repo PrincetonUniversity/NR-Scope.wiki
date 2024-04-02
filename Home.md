@@ -2,7 +2,7 @@
 
 * [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions)
 
-** [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
+  * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
 
 
 ## Files and functions
