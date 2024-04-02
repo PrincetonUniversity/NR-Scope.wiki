@@ -4,17 +4,7 @@
 
   * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
   * [Files and Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#files-and-functions)
-
-## Usage
-
-```
-mkdir build
-cd build
-cmake ../
-make -j ${nof_proc}
-cd nrscope/src/
-sudo ./nrscope
-```
+  * [Usages](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#usage)
 
 ## Logs
 
