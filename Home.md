@@ -3,16 +3,7 @@
 * [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions)
 
   * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
-
-
-## Files and functions
-
-```
-Entry: /nrscope/src/main.cc
-Load config: /nrscope/src/libs/load_config.cc
-Radio thread (cell search, mib decoding, coreset decoding, etc.): /nrscope/src/libs/radio_nr.cc
-Config file: /nrscope/config/config.yaml
-```
+  * [Files and Functions] https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#files-and-functions
 
 ## Usage
 
