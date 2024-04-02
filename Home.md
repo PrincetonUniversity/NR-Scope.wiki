@@ -1,5 +1,6 @@
 [1. Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
-[1. Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
+
+[2. Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Packages-Required)
 
 
 ## Files and functions
