@@ -1,0 +1,1 @@
+To run NG-Scope-5G, you need to install some packages and here are the instructions.
