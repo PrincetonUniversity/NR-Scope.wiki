@@ -1,3 +1,17 @@
+
+If you use NG-Scope-5G, please cite
+`@misc{wan2024evolving,
+      title={Evolving Mobile Cloud Gaming with 5G Standalone Network Telemetry}, 
+      author={Haoran Wan and Kyle Jamieson},
+      year={2024},
+      eprint={2402.04454},
+      archivePrefix={arXiv},
+      primaryClass={cs.NI}
+}`
+
+And please reference this DOI link: https://doi.org/10.48550/arXiv.2402.04454
+
+
 * [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction)
 
 * [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions)
