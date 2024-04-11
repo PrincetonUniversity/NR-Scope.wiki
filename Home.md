@@ -1,7 +1,8 @@
 
 If you use NG-Scope-5G, please cite:
 
-```@misc{wan2024evolving,
+```
+@misc{wan2024evolving,
       title={Evolving Mobile Cloud Gaming with 5G Standalone Network Telemetry}, 
       author={Haoran Wan and Kyle Jamieson},
       year={2024},
