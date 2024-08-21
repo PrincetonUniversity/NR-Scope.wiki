@@ -25,7 +25,7 @@ And please reference this DOI link: https://doi.org/10.48550/arXiv.2402.04454
   * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
   * [Files and Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#files-and-functions)
   * [Usage](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#usage)
-* [Update Logs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/3.-Update-Logs)
+* [Development Log](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/3.-Development-Log)
 * [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-TODOs)
 * [Log Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-Functions)
   * [Local Log](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-Functions#local-log)
