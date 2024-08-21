@@ -16,9 +16,12 @@ And please reference this DOI link: https://doi.org/10.48550/arXiv.2402.04454
 
 
 * [Introduction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction)
+  * [Overview](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction#overview)
+  * [Features](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction#features)
+  * [Roles](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction#roles)
+  * [Citation](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/1.-Introduction#citation)
 
 * [Build Instruction](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions)
-
   * [System Requirements](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#system-requirements)
   * [Files and Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#files-and-functions)
   * [Usage](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/2.-Build-Instructions#usage)
