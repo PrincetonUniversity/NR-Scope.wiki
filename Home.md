@@ -28,3 +28,5 @@ And please reference this DOI link: https://doi.org/10.48550/arXiv.2402.04454
 * [Update Logs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/3.-Update-Logs)
 * [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-TODOs)
 * [Log Functions](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-Functions)
+  * [Local Log](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-Functions#local-log)
+  * [Google BigQuery](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-Log-Functions#google-bigquery)
