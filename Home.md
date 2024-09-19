@@ -30,4 +30,4 @@ And please reference this DOI link: https://doi.org/10.48550/arXiv.2402.04454
   * [Local Log](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-Log-Functions#local-log)
   * [Google BigQuery](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-Log-Functions#google-bigquery)
 * [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-TODOs)
-* [Hardware](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/Hardware)
+* [Hardware](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/6.-Hardware)
