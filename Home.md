@@ -1,5 +1,5 @@
 
-If you use NG-Scope-5G, please cite:
+If you use NR-Scope, please cite:
 
 ```
 @misc{wan2024evolving,
