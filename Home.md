@@ -12,7 +12,6 @@ If you use NR-Scope, please cite:
   url = {https://doi.org/10.1145/3680121.3697808},
   doi = {10.1145/3680121.3697808},
   booktitle = {Companion of the 20th International Conference on Emerging Networking EXperiments and Technologies},
-  pages = {1–8},
   numpages = {8},
   keywords = {5G network; Telemetry; Wireless network; Network measurement},
   location = {Los Angeles, USA},
