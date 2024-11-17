@@ -38,4 +38,4 @@ And please reference this DOI link: https://doi.org/10.1145/3680121.3697808
   * [Google BigQuery](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/4.-Log-Functions#google-bigquery)
 * [TODOs](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/5.-TODOs)
 * [Hardware](https://github.com/PrincetonUniversity/NG-Scope-5G/wiki/6.-Hardware)
-* [Usage Recommendation and FQA](https://github.com/PrincetonUniversity/NR-Scope/wiki/7.-Usage-Recommendations-and-FQA)
+* [Usage Recommendation and FAQ](https://github.com/PrincetonUniversity/NR-Scope/wiki/7.-Usage-Recommendations-and-FAQ)
