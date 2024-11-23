@@ -3,20 +3,20 @@ If you use NR-Scope, please cite:
 
 ```
 @inproceedings{10.1145/3680121.3697808,
-author = {Wan, Haoran and Cao, Xuyang and Marder, Alexander and Jamieson, Kyle},
-title = {NR-Scope: A Practical 5G Standalone Telemetry Tool},
-year = {2024},
-isbn = {9798400711084},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3680121.3697808},
-doi = {10.1145/3680121.3697808},
-booktitle = {Proceedings of the 20th International Conference on Emerging Networking EXperiments and Technologies},
-pages = {73–80},
-numpages = {8},
-keywords = {5G network, network measurement, telemetry, wireless network},
-location = {Los Angeles, CA, USA},
-series = {CoNEXT '24}
+  author = {Wan, Haoran and Cao, Xuyang and Marder, Alexander and Jamieson, Kyle},
+  title = {NR-Scope: A Practical 5G Standalone Telemetry Tool},
+  year = {2024},
+  isbn = {9798400711084},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3680121.3697808},
+  doi = {10.1145/3680121.3697808},
+  booktitle = {Proceedings of the 20th International Conference on Emerging Networking EXperiments and Technologies},
+  pages = {73–80},
+  numpages = {8},
+  keywords = {5G network, network measurement, telemetry, wireless network},
+  location = {Los Angeles, CA, USA},
+  series = {CoNEXT '24}
 }
 ```
 
